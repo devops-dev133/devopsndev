@@ -137,7 +137,7 @@
   .sec-sub{color:var(--muted);max-width:540px;margin:12px auto 0;font-size:16.5px}
 
   /* services */
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:22px}
   .card{position:relative;overflow:hidden;border-radius:24px;padding:28px;
     background:linear-gradient(150deg,rgba(255,255,255,.7),rgba(255,255,255,.32));
     border:1px solid rgba(255,255,255,.85);
@@ -199,6 +199,15 @@
   .cta .btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:inset 0 1px 1px rgba(255,255,255,.55),0 14px 30px -12px rgba(38,74,58,.5);animation:glow 3s ease-in-out infinite}
   .cta .btn-primary:hover{filter:brightness(1.08);color:#fff;animation:none}
   .mail{position:relative;display:inline-block;margin-bottom:26px;font-size:clamp(20px,3.4vw,28px);font-weight:800;color:var(--ink);border-bottom:2px solid rgba(19,25,32,.35);padding-bottom:4px}
+  .contact-links{position:relative;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+  .clink{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:15px;color:var(--ink);
+    background:linear-gradient(150deg,rgba(255,255,255,.75),rgba(255,255,255,.4));
+    border:1px solid rgba(255,255,255,.9);
+    -webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);
+    box-shadow:inset 0 1px 1px rgba(255,255,255,.95),0 12px 28px -14px rgba(52,94,70,.4);
+    transition:transform .18s,border-color .18s}
+  .clink svg{width:18px;height:18px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .clink:hover{transform:translateY(-2px);border-color:rgba(163,201,168,.95)}
 
   footer{border-top:1px solid rgba(255,255,255,.65);padding:30px 0;color:var(--muted);font-size:14px;text-align:center}
   footer a{font-weight:700;color:var(--ink)}
@@ -252,8 +261,8 @@
 <header id="top">
   <div class="wrap">
     <span class="kicker">Available for new projects</span>
-    <h1>Cloud and DevOps that <span>feel good</span> to work with.</h1>
-    <p class="sub">I'm the friendly engineer behind DevopsNDevs. I help small businesses and startups get reliable cloud infrastructure, without the headache.</p>
+    <h1>Cloud, DevOps and <span>web apps</span> that feel good to work with.</h1>
+    <p class="sub">I'm the friendly engineer behind DevopsNDevs. I help small businesses and startups get reliable cloud infrastructure and custom web apps — source code included, without the headache.</p>
     <div class="hero-cta">
       <a class="btn btn-primary" href="mailto:tahs01.ne@gmail.com?subject=Project%20inquiry%20%E2%80%94%20DevopsNDevs">
         <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
@@ -276,38 +285,20 @@
     <div class="sec-head rv">
       <span class="sec-label">Services</span>
       <h2>How I can help you</h2>
-      <p class="sec-sub">Down-to-earth help with the parts of cloud engineering that slow your business down.</p>
+      <p class="sec-sub">Two things I do well: build you a great web app, and keep its cloud infrastructure running smoothly.</p>
     </div>
     <div class="cards">
       <div class="card rv">
-        <div class="chip"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.8-7.93 5.5 5.5 0 0 1 10.6 1.08A3.75 3.75 0 0 1 17 18H7Z"/></svg></div>
-        <h3>Cloud setup &amp; migration</h3>
-        <p>Get your business onto AWS, GCP or Azure the right way — secure, tidy and easy on the budget.</p>
-        <div class="tags"><span>Setup</span><span>Migration</span><span>Cost control</span><span>Security</span></div>
-      </div>
-      <div class="card rv">
-        <div class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 2a10 10 0 0 1 10 10h-6.7A3.3 3.3 0 0 0 12 8.7V2ZM12 22a10 10 0 0 1-10-10h6.7A3.3 3.3 0 0 0 12 15.3V22Z"/></svg></div>
-        <h3>Kubernetes that just runs</h3>
-        <p>Clusters set up properly from day one, so your apps stay up and scale when you grow.</p>
-        <div class="tags"><span>Cluster setup</span><span>Autoscaling</span><span>Monitoring</span></div>
-      </div>
-      <div class="card rv">
-        <div class="chip"><svg viewBox="0 0 24 24"><path d="M13 3 4 14h6l-1 7 9-11h-6l1-7Z"/></svg></div>
-        <h3>DevOps &amp; CI/CD</h3>
-        <p>Simple, reliable pipelines that ship your code on every change — and can roll back in a click.</p>
-        <div class="tags"><span>Automation</span><span>GitOps</span><span>Releases</span></div>
-      </div>
-      <div class="card rv">
-        <div class="chip"><svg viewBox="0 0 24 24"><path d="m12 3 8 4-8 4-8-4 8-4Z"/><path d="m4 12 8 4 8-4M4 17l8 4 8-4"/></svg></div>
-        <h3>Infrastructure as code</h3>
-        <p>Environments your whole team can reproduce, review and rebuild in minutes — not weeks.</p>
-        <div class="tags"><span>Terraform</span><span>Versioned</span><span>Self-service</span></div>
-      </div>
-      <div class="card rv">
         <div class="chip"><svg viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></div>
         <h3>Web apps &amp; custom software</h3>
-        <p>Custom software and production web apps built around how your team works — PHP, Laravel, JavaScript, Next.js. Source code delivered, yours to keep.</p>
-        <div class="tags"><span>Custom apps</span><span>Code included</span><span>PHP</span><span>Laravel</span><span>Next.js</span></div>
+        <p>Full-stack web apps, internal tools and automations built around how your team works. Source code delivered — yours to keep.</p>
+        <div class="tags"><span>Web apps</span><span>PHP</span><span>Laravel</span><span>Next.js</span><span>Code included</span></div>
+      </div>
+      <div class="card rv">
+        <div class="chip"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.8-7.93 5.5 5.5 0 0 1 10.6 1.08A3.75 3.75 0 0 1 17 18H7Z"/></svg></div>
+        <h3>Cloud infrastructure &amp; DevOps</h3>
+        <p>Reliable cloud setups on AWS, GCP or Azure — Kubernetes, CI/CD, Terraform and monitoring. Secure, tidy and easy on the budget.</p>
+        <div class="tags"><span>AWS</span><span>GCP</span><span>Azure</span><span>Kubernetes</span><span>CI/CD</span><span>Terraform</span></div>
       </div>
     </div>
   </div>
@@ -388,6 +379,12 @@
       <h2>Have a project in mind?</h2>
       <p>Send me a few lines about what you're building and I'll get back to you with a friendly, straightforward answer.</p>
       <a class="mail" href="mailto:tahs01.ne@gmail.com?subject=Project%20inquiry%20%E2%80%94%20DevopsNDevs">tahs01.ne@gmail.com</a>
+      <div class="contact-links">
+        <a class="clink" href="https://www.linkedin.com/in/than-htike-soe-07b77925a/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+      </div>
       <a class="btn btn-primary" href="mailto:tahs01.ne@gmail.com?subject=Project%20inquiry%20%E2%80%94%20DevopsNDevs">
         <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
         Send me a message
@@ -398,7 +395,7 @@
 
 <footer>
   <div class="wrap">
-    &copy; <span id="yr"></span> DevopsNDevs &middot; Friendly cloud &amp; DevOps help &middot; <a href="mailto:tahs01.ne@gmail.com">tahs01.ne@gmail.com</a>
+    &copy; <span id="yr"></span> DevopsNDevs &middot; Friendly cloud &amp; DevOps help &middot; <a href="mailto:tahs01.ne@gmail.com">tahs01.ne@gmail.com</a> &middot; <a href="https://www.linkedin.com/in/than-htike-soe-07b77925a/" target="_blank" rel="noopener">LinkedIn</a>
   </div>
 </footer>
 
