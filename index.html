@@ -163,6 +163,26 @@
   .why h3{font-size:17px;margin-bottom:5px}
   .why p{color:var(--muted);font-size:14.5px;margin-bottom:0}
 
+  /* team — who we are */
+  .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:22px}
+  .member{padding:30px}
+  .member-top{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+  .avatar{width:64px;height:64px;flex-shrink:0;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:26px;
+    box-shadow:inset 0 1px 1px rgba(255,255,255,.55),0 10px 22px -10px rgba(38,74,58,.5)}
+  .member h3{font-size:19px;font-weight:800;line-height:1.2}
+  .member .role{font-size:13.5px;font-weight:700;color:var(--accent);margin-top:2px}
+  .member .bio{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+  .member .tags{margin-bottom:18px}
+  .member-links{display:flex;flex-wrap:wrap;gap:10px}
+  .mlink{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;font-size:13.5px;font-weight:700;color:var(--ink);
+    background:linear-gradient(150deg,rgba(255,255,255,.75),rgba(255,255,255,.4));
+    border:1px solid rgba(255,255,255,.9);
+    -webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);
+    box-shadow:inset 0 1px 1px rgba(255,255,255,.95),0 12px 28px -14px rgba(52,94,70,.4);
+    transition:transform .18s,border-color .18s}
+  .mlink:hover{transform:translateY(-2px);border-color:rgba(163,201,168,.95)}
+  .mlink svg{width:15px;height:15px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
   /* process */
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .step{position:relative;overflow:hidden;border-radius:24px;padding:30px;text-align:center;
@@ -248,6 +268,7 @@
     <a class="logo" href="#top"><span class="logo-mark">D</span>DevopsNDevs</a>
     <div class="nav-links" id="navLinks">
       <a href="#services">Services</a>
+      <a href="#who">Who we are</a>
       <a href="#why">Why me</a>
       <a href="#process">Process</a>
       <a href="#contact" class="nav-cta">Contact me</a>
@@ -299,6 +320,64 @@
         <h3>Cloud infrastructure &amp; DevOps</h3>
         <p>Reliable cloud setups on AWS, GCP or Azure — Kubernetes, CI/CD, Terraform and monitoring. Secure, tidy and easy on the budget.</p>
         <div class="tags"><span>AWS</span><span>GCP</span><span>Azure</span><span>Kubernetes</span><span>CI/CD</span><span>Terraform</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="who" style="padding-top:10px">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-label">Who we are</span>
+      <h2>Two engineers, one friendly team</h2>
+      <p class="sec-sub">Meet the people behind DevopsNDevs — cloud &amp; DevOps and full-stack web, side by side.</p>
+    </div>
+    <div class="team">
+      <div class="card member rv">
+        <div class="member-top">
+          <div class="avatar" style="background:linear-gradient(135deg,var(--accent),var(--accent-2))">T</div>
+          <div>
+            <h3>Than Htike Soe (Tahs)</h3>
+            <p class="role">Cloud &amp; DevOps Engineer</p>
+          </div>
+        </div>
+        <p class="bio">Cloud &amp; DevOps engineer with 2+ years across AWS and Azure, built on a networking foundation (CCNA/CCNP). Keeps infrastructure reliable, automated and easy on the budget.</p>
+        <div class="tags"><span>AWS</span><span>Azure</span><span>Kubernetes</span><span>Docker</span><span>Terraform</span><span>Ansible</span><span>CI/CD</span></div>
+        <div class="member-links">
+          <a class="mlink" href="https://tahs.vercel.app/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+            Portfolio
+          </a>
+          <a class="mlink" href="https://github.com/tahs01" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M9 19c-4 1.2-4-2-6-2.5m12 5.5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.5 4.5 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.5 11.5 0 0 0-6 0C6.9 4 5.9 4.3 5.9 4.3a4.2 4.2 0 0 0-.1 3.2A4.5 4.5 0 0 0 4.5 10.5c0 4.6 2.7 5.7 5.5 6-.6.6-.5 1-.5 2"/></svg>
+            GitHub
+          </a>
+          <a class="mlink" href="https://www.linkedin.com/in/than-htike-soe-07b77925a/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+      <div class="card member rv">
+        <div class="member-top">
+          <div class="avatar" style="background:linear-gradient(135deg,#d4657f,#f2a6b8)">C</div>
+          <div>
+            <h3>Chaw Sandi Aung (Chaw)</h3>
+            <p class="role">Senior Web Developer</p>
+          </div>
+        </div>
+        <p class="bio">Senior web developer with 3+ years building full-stack apps with PHP, Laravel and MySQL. Loves clean APIs, tidy databases and shipping with confidence.</p>
+        <div class="tags"><span>PHP</span><span>Laravel</span><span>Python</span><span>MySQL</span><span>Docker</span><span>REST &amp; gRPC</span></div>
+        <div class="member-links">
+          <a class="mlink" href="https://chaw-dev.vercel.app/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+            Portfolio
+          </a>
+          <a class="mlink" href="https://www.linkedin.com/in/chawsandiaung" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+        </div>
       </div>
     </div>
   </div>
